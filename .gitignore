@@ -1,0 +1,86 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+develop-eggs/
+downloads/
+parts/
+sdist/
+var/
+wheels/
+*.manifest
+*.spec.bak
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 单元测试 / 覆盖率
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+
+# ===== PyInstaller 打包产物 =====
+build/
+dist/
+*.spec.bak
+# build.spec 是源码（打包配置），需要纳入版本控制，不忽略
+
+# ===== 运行时数据（用户私有，不入库） =====
+data/
+# data/ 下是运行时生成的 configs.json / settings.json，每个用户不同
+
+# ===== 日志 =====
+*.log
+logs/
+
+# ===== IDE / 编辑器 =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ===== CodeGraph 索引 =====
+.codegraph/
+
+# ===== 操作系统 =====
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ===== 打包后的可执行文件（防止误提交大文件） =====
+*.exe
+*.dll
+*.so
+*.dylib
+
+# ===== 临时文件 =====
+*.tmp
+*.temp
+*.bak
+*.orig
